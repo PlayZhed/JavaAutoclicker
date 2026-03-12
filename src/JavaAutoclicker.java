@@ -7,7 +7,6 @@ public class JavaAutoclicker {
 
     private static volatile boolean stopClicking = false;
     private static Robot robot;
-
     private static JTextField etX, etY, etAmount, etDuration, etPause;
     private static JLabel lbXOut, lbYOut, lbAmountOut, lbDuration, lbPause;
     private static JFrame window;
