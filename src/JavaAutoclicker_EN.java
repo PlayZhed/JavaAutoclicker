@@ -3,7 +3,7 @@ import java.awt.*;
 import java.awt.event.*;
 import java.awt.Robot;
 
-public class JavaAutoclicker {
+public class JavaAutoclicker_EN {
 
     private static volatile boolean stopClicking = false;
     private static Robot robot;
@@ -15,7 +15,7 @@ public class JavaAutoclicker {
         robot = new Robot();
         robot.setAutoDelay(0);
 
-        SwingUtilities.invokeLater(JavaAutoclicker::buildGUI);
+        SwingUtilities.invokeLater(JavaAutoclicker_EN::buildGUI);
         startEscListener();
     }
 
@@ -148,7 +148,7 @@ public class JavaAutoclicker {
 
         new Thread(() -> {
             sleep(500);
-            SwingUtilities.invokeLater(JavaAutoclicker::showClickCatcher);
+            SwingUtilities.invokeLater(JavaAutoclicker_EN::showClickCatcher);
         }, "coord-capture").start();
     }
 
